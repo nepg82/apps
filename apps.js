@@ -23,6 +23,10 @@ const apps = [
         access: "key"
     },
     {
+        url: "https://nepg82.github.io/ourmeds/",
+        access: "key"
+    },
+    {
         url: "https://nepg82.github.io/OurMovies/",
         access: "key"
     },
