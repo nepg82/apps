@@ -23,15 +23,15 @@ const apps = [
         access: "key"
     },
     {
-        url: "https://nepg82.github.io/ourmeds/",
-        access: "key"
-    },
-    {
         url: "https://nepg82.github.io/OurMovies/",
         access: "key"
     },
     {
         url: "https://nepg82.github.io/dmnapto/",
+        access: "key"
+    },
+    {
+        url: "https://nepg82.github.io/rxminder/",
         access: "key"
     },
     {
