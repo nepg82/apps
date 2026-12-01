@@ -6,6 +6,10 @@ const apps = [
         alt: { label: "Open Admin", url: "https://nepg82.github.io/biker-church/admin.html" }
     },
     {
+        url: "https://nepg82.github.io/dottie/",
+        access: "key"
+    },
+    {
         url: "https://nepg82.github.io/FitMac/",
         access: "key",
         alt: { label: "Open Tablet/Gym Mode", url: "https://nepg82.github.io/FitMac/tablet" }
