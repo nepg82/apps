@@ -86,7 +86,7 @@ const apps = [
     /// GAMES
     {
         url: "https://nepg82.github.io/OWPOC/",
-        access: "public"
+        access: "games"
     },
     {
         url: "https://nepg82.github.io/radrider/",
