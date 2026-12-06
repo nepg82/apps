@@ -125,6 +125,7 @@ apps.forEach(app => {
 	        key: "Key Required",
 	        public: "Public Access",
 	        music: "Music Generators"
+	        games: "Games"
 	    };
 
 	    const section = document.createElement("div");
