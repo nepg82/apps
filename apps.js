@@ -68,10 +68,6 @@ const apps = [
         access: "public"
     },
     {
-        url: "https://nepg82.github.io/OWPOC/",
-        access: "public"
-    },
-    {
         url: "https://nepg82.github.io/Putt-Pad/",
         access: "public"
     },
@@ -88,6 +84,10 @@ const apps = [
         access: "public"
     },
     /// GAMES
+    {
+        url: "https://nepg82.github.io/OWPOC/",
+        access: "public"
+    },
     {
         url: "https://nepg82.github.io/radrider/",
         access: "games"
