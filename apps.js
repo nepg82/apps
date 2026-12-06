@@ -87,6 +87,11 @@ const apps = [
         url: "https://nepg82.github.io/Weather-or-Not-HTML/",
         access: "public"
     },
+    /// GAMES
+    {
+        url: "https://nepg82.github.io/radrider/",
+        access: "games"
+    },
     /// MUSIC GENERATORS
     {
         url: "https://nepg82.github.io/chillforge/",
