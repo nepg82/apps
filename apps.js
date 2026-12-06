@@ -124,7 +124,7 @@ apps.forEach(app => {
 	    const sectionNames = {
 	        key: "Key Required",
 	        public: "Public Access",
-	        music: "Music Generators"
+	        music: "Music Generators",
 	        games: "Games"
 	    };
 
