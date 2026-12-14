@@ -27,6 +27,10 @@ const apps = [
         access: "key"
     },
     {
+        url: "https://nepg82.github.io/odie/",
+        access: "key"
+    },
+    {
         url: "https://nepg82.github.io/OurMovies/",
         access: "key"
     },
