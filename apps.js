@@ -96,6 +96,10 @@ const apps = [
         url: "https://nepg82.github.io/radrider/",
         access: "games"
     },
+    {
+        url: "https://nepg82.github.io/radrider2/",
+        access: "games"
+    },
     /// MUSIC GENERATORS
     {
         url: "https://nepg82.github.io/chillforge/",

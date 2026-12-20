@@ -1,4 +1,4 @@
-const CACHE = "apps-launcher-v2.1.2";
+const CACHE = "apps-launcher-v2.1.3";
 
 const FILES = [
     "./",
