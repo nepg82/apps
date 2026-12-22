@@ -1,6 +1,10 @@
 const apps = [
     /// GAMES
     {
+        url: "https://nepg82.github.io/adventurer/",
+        access: "games"
+    },
+    {
         url: "https://nepg82.github.io/OWPOC/",
         access: "games"
     },
