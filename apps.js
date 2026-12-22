@@ -1,4 +1,17 @@
 const apps = [
+    /// GAMES
+    {
+        url: "https://nepg82.github.io/OWPOC/",
+        access: "games"
+    },
+    {
+        url: "https://nepg82.github.io/radrider/",
+        access: "games"
+    },
+    {
+        url: "https://nepg82.github.io/radrider2/",
+        access: "games"
+    },
     // KEY REQUIRED
     {
         url: "https://nepg82.github.io/biker-church/",
@@ -86,19 +99,6 @@ const apps = [
     {
         url: "https://nepg82.github.io/Weather-or-Not-HTML/",
         access: "public"
-    },
-    /// GAMES
-    {
-        url: "https://nepg82.github.io/OWPOC/",
-        access: "games"
-    },
-    {
-        url: "https://nepg82.github.io/radrider/",
-        access: "games"
-    },
-    {
-        url: "https://nepg82.github.io/radrider2/",
-        access: "games"
     },
     /// MUSIC GENERATORS
     {
